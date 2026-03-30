@@ -1,119 +1,123 @@
-# 🚀 Task Management System (FastAPI + JWT Authentication)
+# 🚀 Task Management System (Full Stack)
 
-A scalable backend system built using FastAPI that allows users to manage tasks efficiently with secure authentication.
+## 📌 Overview
+
+A full-stack Task Management System built using **React (Frontend)** and **FastAPI (Backend)**.
+The application allows users to manage tasks with authentication and complete CRUD operations.
 
 ---
 
-## 🔥 Features
+## ✨ Features
 
-* User Signup & Login (JWT Authentication)
-* Secure Password Hashing
-* Create, Update, Delete Tasks
-* Get All Tasks / Filter by Status
-* Protected Routes (Only Authenticated Users)
-* RESTful API Design
-* Modular Backend Architecture
+* 🔐 User Authentication (Signup & Login using JWT)
+* ➕ Create Tasks
+* 📋 View Tasks
+* ✏️ Edit Tasks
+* ❌ Delete Tasks
+* 🌐 REST API Integration
+* ⚡ Real-time UI updates
 
 ---
 
 ## 🛠️ Tech Stack
 
-* Python
+### Frontend
+
+* React.js
+* Axios
+* CSS
+
+### Backend
+
 * FastAPI
-* SQLAlchemy (ORM)
-* SQLite / PostgreSQL
-* JWT (Authentication)
-* Passlib (Password Hashing)
+* SQLAlchemy
+* SQLite
+* JWT Authentication
 
 ---
 
 ## 📂 Project Structure
 
 ```
-task-manager/
-│── main.py
-│── models.py
-│── schemas.py
-│── crud.py
-│── database.py
-│── auth.py
+Task-Management-System/
+│
+├── backend/
+│   ├── main.py
+│   ├── models.py
+│   ├── schemas.py
+│   ├── crud.py
+│   ├── auth.py
+│   └── database.py
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── App.js
+│   │   └── api.js
+│
+└── README.md
 ```
 
 ---
 
-## ⚙️ Setup Instructions
+## ⚙️ Installation & Setup
 
-### 1. Clone the Repository
+### 🔹 Backend Setup
 
-```
-git clone https://github.com/yourusername/task-management-system-fastapi.git
-cd task-management-system-fastapi
-```
-
-### 2. Create Virtual Environment
-
-```
+```bash
+cd backend
 python -m venv venv
-venv\Scripts\activate   # Windows
-```
-
-### 3. Install Dependencies
-
-```
-pip install fastapi uvicorn sqlalchemy passlib[bcrypt] python-jose
-```
-
-### 4. Run the Server
-
-```
+venv\Scripts\activate
+pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
 ---
 
-## 🌐 API Documentation
+### 🔹 Frontend Setup
 
-Visit:
-
-```
-http://127.0.0.1:8000/docs
+```bash
+cd frontend
+npm install
+npm start
 ```
 
 ---
 
-## 🔐 Authentication Flow
-
-1. Signup → `/signup`
-2. Login → `/login` → Get JWT Token
-3. Click **Authorize** in Swagger UI
-4. Use token → Access protected APIs
-
----
-
-## 📌 Sample API Endpoints
+## 🌍 API Endpoints
 
 | Method | Endpoint    | Description   |
 | ------ | ----------- | ------------- |
 | POST   | /signup     | Register user |
 | POST   | /login      | Login user    |
-| POST   | /tasks      | Create task   |
 | GET    | /tasks      | Get all tasks |
+| POST   | /tasks      | Create task   |
 | PUT    | /tasks/{id} | Update task   |
 | DELETE | /tasks/{id} | Delete task   |
 
 ---
 
-## 🎯 Key Highlights
+## 📸 Screenshots
 
-* Designed scalable backend using FastAPI
-* Implemented JWT authentication and secure APIs
-* Built modular architecture (models, schemas, CRUD)
-* Used SQLAlchemy ORM for efficient DB operations
+(Add your screenshots here)
+
+---
+
+## 💡 Future Enhancements
+
+* Task status (Completed / Pending)
+* User-specific task filtering
+* Deployment (AWS / Render)
 
 ---
 
 ## 👨‍💻 Author
 
-Gubbala P V Durga Malleswara Rao
-📧 [gubbalapavan9347@gmail.com](mailto:gubbalapavan9347@gmail.com)
-🔗 GitHub: https://github.com/yourusername
+**Gubbala P V Durga Malleswara Rao**
+
+* GitHub: https://github.com/
+* LinkedIn: https://linkedin.com/
+
+---
+
+## ⭐ If you like this project, give it a star!
